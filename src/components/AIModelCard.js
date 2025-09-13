@@ -1,6 +1,7 @@
 import React from 'react';
 import { AIModel } from '../ai-models/AIModel';
 
+
 const AIModelCard = ({ aiModel }) => {
     return (
         <div>
